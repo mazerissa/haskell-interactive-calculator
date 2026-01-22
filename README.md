@@ -14,15 +14,15 @@ A simple Haskell program that lets you perform basic arithmetic with two numbers
 Using GHC:
 
 ```bash
-ghc Main.hs -o calculator
-./calculator
+ghc Calculator.hs -o Calculator
+./Calculator
 ```
 
 Or in GHCi:
 
 ```haskell
-:load Main.hs
-main
+:load Calculator.hs
+Calculator
 ```
 
 ## Example Usage
